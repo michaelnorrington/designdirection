@@ -3,8 +3,8 @@ title: "Michael Norrington — Design Direction"
 description: "Michael Norrington - Design Direction. Solving service and product design challenges, with empathy and verve."
 
 # If the repository is named <your-username>.github.io, leave baseurl empty.
-# If it has any other name (e.g. "mn-dd"), set baseurl to "/mn-dd".
-baseurl: "/mn-dd"
+# If it has any other name (e.g. "design-direction"), set baseurl to "/design-direction".
+baseurl: "/design-direction"
 url: "https://michaelnorrington.github.io"
 
 # Google Analytics: paste your GA4 Measurement ID here (looks like "G-XXXXXXXXXX").

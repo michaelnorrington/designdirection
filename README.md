@@ -83,8 +83,8 @@ your GitHub username must be `michaelnorrington`.
 4. After a minute or two the site is live at `https://<your-username>.github.io`.
    Each later commit rebuilds it automatically; the **Actions** tab shows progress and any build errors.
 
-If you use a repository with any other name (e.g. `mn-dd`), the site will be at
-`https://<your-username>.github.io/mn-dd/`, and you must set `baseurl: "/mn-dd"` in `_config.yml`.
+If you use a repository with any other name (e.g. `design-direction`), the site will be at
+`https://<your-username>.github.io/design-direction/`, and you must set `baseurl: "/design-direction"` in `_config.yml`.
 
 A custom domain (e.g. `www.michaelnorrington.com`) can be added later under
 Settings → Pages → Custom domain, once you own that domain.
