@@ -1,0 +1,36 @@
+# Site settings — GitHub Pages builds this site with Jekyll automatically.
+title: "Michael Norrington — Design Direction"
+description: "Michael Norrington - Design Direction. Solving service and product design challenges, with empathy and verve."
+
+# If the repository is named <your-username>.github.io, leave baseurl empty.
+# If it has any other name (e.g. "mn-dd"), set baseurl to "/mn-dd".
+baseurl: "/mn-dd"
+url: "https://michaelnorrington.github.io"
+
+# Google Analytics: paste your GA4 Measurement ID here (looks like "G-XXXXXXXXXX").
+# Leave empty to switch analytics off. The tracking code lives in _includes/analytics.html.
+google_analytics: ""
+
+markdown: kramdown
+
+# Articles live in the _thinking folder, one .md file each.
+# Each becomes a page at /thinking/<file-name>/
+collections:
+  thinking:
+    output: true
+    permalink: /thinking/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: thinking
+    values:
+      layout: article
+
+# Files not published to the website
+exclude:
+  - archive
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
