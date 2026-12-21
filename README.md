@@ -1,5 +1,7 @@
 # Michael Norrington — Design Direction
 
+This website is a vibe-coded experiment using Claude.
+
 A small Jekyll site, built and hosted for free by GitHub Pages.
 You edit it with markdown (`.md`) files, either on github.com or on your computer.
 
