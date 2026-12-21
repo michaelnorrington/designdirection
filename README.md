@@ -60,6 +60,12 @@ articles to reorder them.
 **Images:** upload them to the `images` folder and use `/images/file-name.jpg`
 in the `figure` line, or use a full `https://` address.
 
+**Sharing preview:** when a link is shared in Slack, LinkedIn, iMessage etc.,
+it shows `images/og-image.png` (1200×630) with the page title and description.
+To give one article its own preview picture, add `image: /images/my-image.png`
+to its front matter (ideally 1200×630). Browser tab icons are
+`images/favicon.png`, `images/apple-touch-icon.png` and `images/icon-512.png`.
+
 ## Google Analytics
 
 1. Create a GA4 property at analytics.google.com and copy its Measurement ID (`G-XXXXXXXXXX`).
