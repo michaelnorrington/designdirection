@@ -49,6 +49,10 @@ archive/                 The original site files (not published)
 3. Commit. The article gets its own page, and a link appears in the
    "Thinking" list on the homepage.
 
+**Dates:** the `date:` line sets the date shown on the homepage list and the
+article page. Change it to any date you like, written as `YYYY-MM-DD`
+(e.g. `2024-06-01`). Only the month and year are shown ("June 2024").
+
 **Order of the list:** links are sorted by `order`. Give a new article the next
 number up (currently 12) to put it at the end of the list. You can renumber
 articles to reorder them.
