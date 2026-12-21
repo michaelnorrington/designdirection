@@ -11,9 +11,6 @@
                     Michael Norrington — Design Direction
                 </a>
             </p>
-            <nav>
-                <span>— About</span>
-            </nav>
         </header>
 
         <main>
@@ -33,7 +30,7 @@
                     <li class="writing-item">
                         <div class="writing-item-content">
                             <a href="{{ article.url | relative_url }}" class="writing-item-title">{{ article.title }}</a>
-                            <span class="writing-item-date">{{ article.date | date: "%d %B %Y" }}</span>
+                            <span class="writing-item-date">{{ article.date | date: "%B %Y" }}</span>
                         </div>
                     </li>
                     {% endfor %}
