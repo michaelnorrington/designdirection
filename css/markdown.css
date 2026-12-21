@@ -1,0 +1,50 @@
+/* Additions to style.css (which is unchanged from the original site).
+   Markdown puts all of an article inside one container, so these rules keep
+   the original look: text at 48rem wide, figures at full width. */
+
+.article-markdown {
+    max-width: none;
+}
+
+.article-markdown > * {
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article-markdown > figure {
+    max-width: none;
+    margin: 3rem 0;
+}
+
+/* Images added with plain markdown ![alt](src) */
+.article-markdown img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Headings, lists and quotes written in markdown */
+.article-markdown h2,
+.article-markdown h3 {
+    margin-top: 3rem;
+}
+
+.article-markdown ul,
+.article-markdown ol {
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+    line-height: 2;
+    font-size: 1.125rem;
+}
+
+.article-markdown blockquote {
+    border-left: 4px solid #b1b4b6;
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Space between the homepage introduction and the Thinking list,
+   matching the space under articles on the original pages */
+.home-intro {
+    margin-bottom: 6rem;
+}

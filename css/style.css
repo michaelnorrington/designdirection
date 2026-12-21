@@ -1,0 +1,313 @@
+/* Michael Norrington - Design Direction Styles */
+
+/* CSS Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #f0f4f5;
+    color: #0b0c0c;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: #0643F5;
+    line-height: 1.4;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
+/* Links - Global Forced Styles */
+a {
+    text-decoration: underline !important;
+    color: #0643F5 !important;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+a:hover {
+    text-decoration: none !important;
+    color: #0027b4 !important;
+}
+
+/* Site Title Link */
+.site-title-link {
+    color: #0643F5 !important;
+    font-weight: 600;
+}
+
+.site-title-link:hover {
+    color: #0027b4 !important;
+    text-decoration: none !important;
+}
+
+/* Focus State - GOV.UK Yellow */
+*:focus-visible {
+    outline: 3px solid transparent;
+    box-shadow: 0 -2px #fd0, 0 4px #0b0c0c;
+    background-color: #fd0;
+    color: #0b0c0c !important;
+    text-decoration: none;
+}
+
+/* Layout */
+.container {
+    min-height: 100vh;
+    padding: 3rem 1.5rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding: 4rem 3rem;
+    }
+}
+
+/* Header & Navigation */
+header {
+    margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+    header {
+        margin-bottom: 6rem;
+    }
+}
+
+.site-title {
+    font-size: 1.125rem;
+    line-height: 2;
+    margin-bottom: 1.5rem;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.125rem;
+    line-height: 2;
+}
+
+nav a,
+nav span {
+    font-weight: 600;
+}
+
+nav span {
+    color: #0b0c0c;
+}
+
+/* Main Content */
+main {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Prose Styles */
+.prose-gov {
+    line-height: 2;
+    font-size: 1.125rem;
+}
+
+.content-wrapper {
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.content-wrapper p {
+    margin-bottom: 2rem;
+}
+
+/* Article Styles */
+article {
+    margin-bottom: 6rem;
+}
+
+.article-header {
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.article-date {
+    color: #505a5f;
+    font-size: 1.125rem;
+    line-height: 2;
+    margin-bottom: 3rem;
+}
+
+.article-content {
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.article-content p {
+    line-height: 2;
+    font-size: 1.125rem;
+    color: #0b0c0c;
+    margin-bottom: 2rem;
+}
+
+/* Images in Articles */
+figure {
+    margin: 3rem 0;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.875rem;
+    color: #505a5f;
+    margin-top: 1rem;
+    font-style: italic;
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.image-fallback {
+    width: 100%;
+    height: 300px;
+    background-color: #f3f2f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #505a5f;
+    font-style: italic;
+    border: 1px solid #b1b4b6;
+    font-size: 1.125rem;
+}
+
+/* Previous Writing Section */
+.previous-writing {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding-top: 3rem;
+    border-top: 4px solid #0b0c0c;
+}
+
+.previous-writing h2 {
+    margin-bottom: 2rem;
+}
+
+.writing-list {
+    list-style: none;
+    padding: 0;
+}
+
+.writing-item {
+    border-top: 1px solid #b1b4b6;
+    padding: 1rem 0;
+}
+
+.writing-item-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .writing-item-content {
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+    }
+}
+
+.writing-item-title {
+    font-size: 1.25rem;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.writing-item-title.active {
+    color: #0b0c0c;
+    font-weight: 500;
+}
+
+.writing-item-date {
+    color: #505a5f;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+/* Footer */
+footer {
+    margin-top: 8rem;
+    padding-bottom: 3rem;
+}
+
+.footer-image {
+    margin-bottom: 3rem;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    background-color: #e5e5e5;
+    min-height: 200px;
+}
+
+@media (min-width: 768px) {
+    .footer-image {
+        max-width: 300px;
+    }
+}
+
+.footer-text {
+    font-size: 0.875rem;
+    color: #505a5f;
+}
+
+/* Utility Classes */
+.thin-rule {
+    border-top: 1px solid #b1b4b6;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
