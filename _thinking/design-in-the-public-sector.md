@@ -9,7 +9,7 @@ I use design methodologies to guide product teams to achieve outcomes that meet 
 
 As a service designer at DWP Digital, I've organised and supported the Apply for New Style Job Seeker's Allowance product team to a 'met' results in their Public Beta Service Assessment. More recently, I've been a part of the multiple teams delivering the high-profile Kickstart Scheme, the flagship policy of the Chancellor's Plan for Jobs.
 
-{% include figure.html src="/images/og-image.png" alt="Placeholder image of a team collaborating on a service design map." caption="Figure 2: Collaboration is key to successful public service design." %}
+{% include figure.html src="/images/og-image.png" alt="The shadow of a person’s head and shoulders falling across a large pink flower-shaped cut-out with a smiley face." caption="Figure 1: Michael Norrington." %}
 
 Previously, I delivered effective solutions as Head of Design at U.K. top-50 full-service digital marketing agency twentysix. There I relished the daily opportunities of the business age of digital transformation and the challenges inherent in the leadership of an award-winning design team.
 

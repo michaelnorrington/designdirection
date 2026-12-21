@@ -7,7 +7,7 @@ description: Continuous Delivery isn't just for developers; it's a powerful mind
 
 Continuous Delivery (CD) isn't just for developers; it's a powerful mindset for design teams too. It means constantly iterating, testing, and releasing small design improvements based on rapid user feedback.
 
-{% include figure.html src="/images/og-image.png" alt="A placeholder graphic representing continuous delivery flow." caption="Figure 1: Visualizing the rapid feedback loops enabled by CD." %}
+{% include figure.html src="/images/og-image.png" alt="The shadow of a person’s head and shoulders falling across a large pink flower-shaped cut-out with a smiley face." caption="Figure 1: Michael Norrington." %}
 
 In the public sector, this speed is vital. It reduces risk, ensures compliance with GDS standards through early assessment, and keeps our services grounded in evolving user needs rather than long-term, speculative planning.
 
