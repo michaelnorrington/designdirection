@@ -10,7 +10,8 @@ index.md                 Homepage introduction (markdown)
 _thinking/               One .md file per article; these build the "Thinking" list
 _layouts/home.html       Homepage template (intro + Thinking list)
 _layouts/article.html    Article template (Back link, title, date, content)
-_includes/analytics.html Google Analytics placeholder
+_includes/analytics.html Google Tag Manager (head part)
+_includes/analytics-body.html Google Tag Manager (noscript part, after <body>)
 _includes/figure.html    Full-width image with caption, for use in articles
 _includes/head.html      Shared <head> (fonts, styles, analytics)
 _includes/footer.html    Shared footer
@@ -66,13 +67,18 @@ To give one article its own preview picture, add `image: /images/my-image.png`
 to its front matter (ideally 1200×630). Browser tab icons are
 `images/favicon.png`, `images/apple-touch-icon.png` and `images/icon-512.png`.
 
-## Google Analytics
+## Analytics (Google Tag Manager)
 
-1. Create a GA4 property at analytics.google.com and copy its Measurement ID (`G-XXXXXXXXXX`).
-2. In `_config.yml`, set `google_analytics: "G-XXXXXXXXXX"` and commit.
+Every page loads the Google Tag Manager container set in `_config.yml`:
+`google_tag_manager: "GTM-5724F777"`. Change the ID there to use another
+container, or empty it (`""`) to switch tracking off.
 
-The tag code is in `_includes/analytics.html` and loads on every page. It
-loads nothing until the ID is filled in.
+What gets tracked is set up in Tag Manager (tagmanager.google.com), not here:
+add a **Google tag** with your GA4 Measurement ID (`G-…`), trigger it on
+**All Pages** (Initialization – All Pages is best), and **Publish** the container.
+
+The code is in `_includes/analytics.html` (top of `<head>`) and
+`_includes/analytics-body.html` (right after `<body>`).
 
 ## Publish on GitHub Pages
 

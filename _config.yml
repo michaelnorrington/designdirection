@@ -7,9 +7,10 @@ description: "Michael Norrington - Design Direction. Solving service and product
 baseurl: "/design-direction"
 url: "https://michaelnorrington.github.io"
 
-# Google Analytics: paste your GA4 Measurement ID here (looks like "G-XXXXXXXXXX").
-# Leave empty to switch analytics off. The tracking code lives in _includes/analytics.html.
-google_analytics: ""
+# Google Tag Manager container ID (looks like "GTM-XXXXXXX"). Loads on every page.
+# Leave empty to switch tracking off. The code lives in _includes/analytics.html
+# (head) and _includes/analytics-body.html (start of body).
+google_tag_manager: "GTM-5724F777"
 
 markdown: kramdown
 
