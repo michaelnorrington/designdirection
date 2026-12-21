@@ -1,0 +1,14 @@
+{% comment %}
+  Full-width image with caption, same as the original article pages.
+  Use in an article:
+  {% include figure.html src="https://..." alt="Describe the image" caption="Figure 1: ..." %}
+  For your own images, put them in /images and use src="/images/my-image.jpg"
+{% endcomment %}{% assign fig_src = include.src %}{% if fig_src contains "://" %}{% else %}{% assign fig_src = include.src | relative_url %}{% endif %}
+<figure>
+    <img
+        src="{{ fig_src }}"
+        alt="{{ include.alt }}"
+        onerror="this.style.display='none'; this.parentNode.innerHTML += '<div class=\'image-fallback\'>Image failed to load: {{ include.alt | escape }}</div>';"
+    >
+    {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>
