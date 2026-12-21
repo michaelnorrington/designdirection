@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+    <div class="container">
+        <header>
+            <p class="site-title">
+                <a href="{{ '/' | relative_url }}" class="site-title-link">
+                    Michael Norrington — Design Direction
+                </a>
+            </p>
+            <nav>
+                <span>— About</span>
+            </nav>
+        </header>
+
+        <main>
+            <h1 class="content-wrapper">
+                {{ page.heading }}
+            </h1>
+
+            <div class="content-wrapper prose-gov home-intro">
+{{ content }}
+            </div>
+
+            <section class="previous-writing">
+                <h2>Thinking</h2>
+                <ul class="writing-list">
+                    {% assign articles = site.thinking | sort: "order" %}
+                    {% for article in articles %}
+                    <li class="writing-item">
+                        <div class="writing-item-content">
+                            <a href="{{ article.url | relative_url }}" class="writing-item-title">{{ article.title }}</a>
+                            <span class="writing-item-date">{{ article.date | date: "%d %B %Y" }}</span>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </main>
+
+{% include footer.html %}
+    </div>
+</body>
+</html>
