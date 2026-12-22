@@ -5,7 +5,7 @@ order: 13
 description: "Here's what we agreed, why it matters and how we're planning to put it into practice."
 ---
 
-In my previous post, I shared how we brought our NHS.UK interaction and service designers together to explore what we needed from our community, why we existed and how we wanted to work together. Since then, we've taken those conversations and turned them into our first profession charter. Here's what we agreed, why it matters and how we're planning to put it into practice.
+In my [previous post]({{ '/thinking/how-to-create-a-shared-charter-for-your-design-profession/' | relative_url }}), I shared how we brought our NHS.UK interaction and service designers together to explore what we needed from our community, why we existed and how we wanted to work together. Since then, we've taken those conversations and turned them into our first profession charter. Here's what we agreed, why it matters and how we're planning to put it into practice.
 
 ## From the workshop to a first version
 
