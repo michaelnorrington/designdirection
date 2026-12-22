@@ -68,7 +68,7 @@ We identified a range of opportunities to improve the experience:
 
 ## What’s next
 
-Based on our findings, we recommended continuing as a dedicated team into the next quarter to test and iterate on proposed improvements. We’ve prioritised experiments around homepage labelling, contextual signposting, navigation customisation and return journeys from website pages back into App top tasks. We’ve also committed to developing and testing guidance for NHS website teams to consistently design and delivery website content and tools within the App and supporting App teams to explore the integration of NHS website content into health records and other App features.
+Based on our findings, we recommended continuing as a dedicated team into the next quarter to test and iterate on proposed improvements. We’ve prioritised experiments around homepage labelling, contextual signposting, navigation customisation and return journeys from website pages back into App top tasks. We’ve also committed to developing and testing guidance for NHS website teams to consistently design and deliver website content and tools within the App and supporting App teams to explore the integration of NHS website content into health records and other App features.
 
 ## References
 
