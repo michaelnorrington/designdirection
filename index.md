@@ -12,7 +12,7 @@ Previously, at DWP Digital, I led user-centred design strategy and collaboration
 
 Before moving into the public sector, I was Head of Design at twentysix (now part of MSQ), a UK top-50 full-service digital marketing agency. There, I relished the opportunities of digital transformation and the challenges of leading an award-winning design team. I worked with domestic and global brands across the private, public and third sectors, including Arla Foods, The Guide Dogs for the Blind Association, Mercedes-Benz Vans, Cushman & Wakefield, Small Luxury Hotels of the World, NHS Blood & Transplant, Hitachi Capital UK, Innovate UK and Antalis Paper & Packaging.
 
-You can find me on <a href="www.linkedin.com/in/michael-norrington-78402323" target="_blank">LinkedIn</a>.
+You can find me on <a href="www.linkedin.com/in/michael-norrington-78402323" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
 
 <!-- The "Thinking" list below this introduction is built automatically
      from the .md files in the _thinking folder. See README.md. -->
