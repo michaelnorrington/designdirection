@@ -47,6 +47,12 @@
     margin-bottom: 2rem;
 }
 
+/* Smaller subheading (### in markdown): 21px, halfway between
+   paragraph text (18px) and h2 (24px) */
+h3 {
+    font-size: 1.3125rem;
+}
+
 /* Space between the homepage title and the introduction text */
 h1.content-wrapper {
     margin-bottom: 3rem;
