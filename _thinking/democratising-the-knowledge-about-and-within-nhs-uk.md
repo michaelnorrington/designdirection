@@ -57,7 +57,7 @@ The intention was to make information self-service, reusable and open to improve
 
 ## What we learned, in principles
 
-1. Organise knowledge around people, not products. A shared understanding of user tasks helps different disciplines connect their work and see the bigger picture.
+1. Organise knowledge around people, not products. A shared understanding of user tasks helps different disciplines connect their work and see the bigger picture
 2. Make information useful before it's complete. Sharing what we know, including the gaps, creates opportunities to learn and improve together.
 
-For me, this work reinforces that service design is also about helping organisations better understand the services they provide. When knowledge is easier to find, understand and share, product teams can make better-informed decisions that ultimately improve patient outcomes and release productivity gains.
+This work reinforces that service design is also about helping organisations better understand the services they provide. When knowledge is easier to find, understand and share, product teams can make better-informed decisions that ultimately improve patient outcomes and release productivity gains.
