@@ -5,6 +5,8 @@ order: 14
 description: "We’ve been exploring problems and opportunities to improve the user journeys and interactions between the NHS app and NHS website."
 ---
 
+[Read the original on the NHS app design history site.](https://design-history.nhsapp.service.nhs.uk/navigation/2026/01/website-content-in-app/)
+
 We’ve been exploring problems and opportunities to improve the user journeys and interactions between the NHS app and NHS website.
 
 ## Why we’re doing this work

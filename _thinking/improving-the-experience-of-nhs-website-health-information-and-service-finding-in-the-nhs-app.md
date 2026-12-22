@@ -5,11 +5,13 @@ order: 15
 description: "We’ve been testing ways to improve user journeys that include both the NHS app and NHS website, with a focus on how people find general health information or NHS services."
 ---
 
+[Read the original (including images!) on the NHS app design history site.](https://design-history.nhsapp.service.nhs.uk/navigation/2026/06/health-info-service-finding-experience/)
+
 We’ve been testing ways to improve user journeys that include both the NHS app and NHS website, with a focus on how people find general health information or NHS services.
 
 ## Why we’re doing this work
 
-Earlier this year, we posted about our exploration into how [NHS app users experience NHS website information and tools](https://design-history.nhsapp.service.nhs.uk/navigation/2026/01/website-content-in-app/).
+Earlier this year, we posted about our exploration into how [NHS app users experience NHS website information and tools]({{ '/thinking/exploring-how-nhs-app-users-experience-nhs-website-information-and-tools/' | relative_url }}).
 
 We found that:
 
