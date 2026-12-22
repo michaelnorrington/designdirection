@@ -1,17 +1,18 @@
 ---
 layout: home
-heading: Solving service and product design challenges, with empathy and verve.
+heading: Tackling service and product design problems in the public sector, with empathy, determination and craft.
+
 ---
 
-I use design methodologies to guide product teams to achieve outcomes that meet user and business goals, helping to deliver lasting digital transformation that always starts with user needs.
+I combine years of design leadership experience with user-centred design methods to help teams and communities of practice tackle complex challenges. I focus on bringing people together, balancing user needs with organisational goals and creating the conditions for lasting change.
 
-As a service designer at DWP Digital, I've organised and supported the Apply for New Style Job Seeker's Allowance product team to a 'met' results in their Public Beta Service Assessment. More recently, I've been a part of the multiple teams delivering the high-profile Kickstart Scheme, the flagship policy of the Chancellor's Plan for Jobs.
+At NHS Digital and NHS England, I’ve led service and interaction design across multidisciplinary teams delivering the NHS’ National Digital Channels. My work spans shaping new services, improving existing experiences and tackling complex challenges at the intersection of healthcare policy, technology and user needs. As a design leader within NHS.UK, I’ve worked across organisational boundaries to influence strategic decisions, strengthen design practice and help teams deliver accessible, inclusive and sustainable services at scale.
 
-Previously, I delivered effective solutions as Head of Design at U.K. top-50 full-service digital marketing agency twentysix. There I relished the daily opportunities of the business age of digital transformation and the challenges inherent in the leadership of an award-winning design team.
+Previously, at DWP Digital, I led user-centred design strategy and collaboration across multiple product teams, including those delivering the COVID-19 response Kickstart Scheme, a flagship policy of the Chancellor’s Plan for Jobs that helped young people start their careers and businesses grow through funded work placements.
 
-I've worked with domestic and global brands across private, public and third sectors on B2C and B2B accounts, including Arla Foods, The Guide Dogs for the Blind Association, Mercedes-Benz Vans, Cushman & Wakefield, Small Luxury Hotels of the World, NHS Blood & Transplant, Hitachi Capital UK, Innovate UK and Antalis Paper & Packaging.
+Before moving into the public sector, I was Head of Design at twentysix (now part of MSQ), a UK top-50 full-service digital marketing agency. There, I relished the opportunities of digital transformation and the challenges of leading an award-winning design team. I worked with domestic and global brands across the private, public and third sectors, including Arla Foods, The Guide Dogs for the Blind Association, Mercedes-Benz Vans, Cushman & Wakefield, Small Luxury Hotels of the World, NHS Blood & Transplant, Hitachi Capital UK, Innovate UK and Antalis Paper & Packaging.
 
-You can find me on <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+You can find me on <a href="www.linkedin.com/in/michael-norrington-78402323" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
 
 <!-- The "Thinking" list below this introduction is built automatically
      from the .md files in the _thinking folder. See README.md. -->
