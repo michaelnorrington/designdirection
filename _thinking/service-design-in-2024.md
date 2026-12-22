@@ -2,6 +2,7 @@
 title: "Service Design in 2024"
 date: 2025-10-15
 order: 4
+published: false
 description: "Service Design in 2024 — placeholder article."
 ---
 

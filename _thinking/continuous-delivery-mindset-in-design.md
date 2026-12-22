@@ -2,6 +2,7 @@
 title: The Continuous Delivery Mindset in Design
 date: 2025-12-03
 order: 1
+published: false
 description: Continuous Delivery isn't just for developers; it's a powerful mindset for design teams too.
 ---
 

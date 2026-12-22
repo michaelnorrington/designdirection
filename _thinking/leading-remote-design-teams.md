@@ -2,6 +2,7 @@
 title: "Leading Remote Design Teams"
 date: 2025-08-20
 order: 6
+published: false
 description: "Leading Remote Design Teams — placeholder article."
 ---
 

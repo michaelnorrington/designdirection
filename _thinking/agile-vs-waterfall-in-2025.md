@@ -2,6 +2,7 @@
 title: "Agile vs Waterfall in 2025"
 date: 2025-05-12
 order: 9
+published: false
 description: "Agile vs Waterfall in 2025 — placeholder article."
 ---
 

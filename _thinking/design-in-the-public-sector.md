@@ -2,6 +2,7 @@
 title: Design in the Public Sector
 date: 2025-12-03
 order: 2
+published: false
 description: Using design methodologies to guide product teams in the public sector.
 ---
 

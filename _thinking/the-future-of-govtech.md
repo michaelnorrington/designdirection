@@ -2,6 +2,7 @@
 title: "The Future of GovTech"
 date: 2025-07-10
 order: 7
+published: false
 description: "The Future of GovTech — placeholder article."
 ---
 
