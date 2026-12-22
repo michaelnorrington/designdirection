@@ -3,8 +3,8 @@ title: "Michael Norrington — Design Direction"
 description: "Michael Norrington - Design Direction. Tackling service and product design problems in the public sector, with empathy, determination and craft."
 
 # If the repository is named <your-username>.github.io, leave baseurl empty.
-# If it has any other name (e.g. "design-direction"), set baseurl to "/design-direction".
-baseurl: "/design-direction"
+# If it has any other name (e.g. "designdirection"), set baseurl to "/designdirection".
+baseurl: "/designdirection"
 url: "https://michaelnorrington.github.io"
 
 # Google Tag Manager container ID (looks like "GTM-XXXXXXX"). Loads on every page.
