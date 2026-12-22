@@ -1,6 +1,6 @@
 ---
 layout: home
-heading: Tackling public sector service and product design problems, with empathy, determination and craft.
+heading: Tackling service and product design problems in the public sector, with empathy, determination and craft.
 
 ---
 
