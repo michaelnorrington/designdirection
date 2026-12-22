@@ -81,4 +81,4 @@ The workshop itself is an important part of that. Bringing people together to ta
 
 And that's what makes it worth doing.
 
-To view the first version, go to the follow-up post, Our NHS.UK design professions charter.
+To view the first version, go to the follow-up post, [Our NHS.UK design professions charter]({{ '/thinking/our-nhs-uk-design-professions-charter/' | relative_url }}).
