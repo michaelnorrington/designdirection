@@ -52,8 +52,9 @@ h1.content-wrapper {
     margin-bottom: 3rem;
 }
 
-/* "Thinking" heading in the same colour as paragraph text */
-.previous-writing h2 {
+/* Only page headings (h1) and links are blue. All other headings are the
+   same colour as paragraph text. */
+h2, h3, h4, h5, h6 {
     color: #0b0c0c;
 }
 
