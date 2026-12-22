@@ -38,19 +38,19 @@ Before bringing people together, it's worth considering:
 
 We used three conversations and a huge whiteboard to explore the foundations of our charter.
 
-1\. Who is our community for?
+### 1. Who is our community for?
 
 Start with the people. Ask what designers need from their community, but also what their stakeholders need from them. Think about opportunities to share knowledge, support each other, develop skills and build connections across teams.
 
 This helps establish who the community serves and what it should offer.
 
-2\. Why do we need a community?
+### 2. Why do we need a community?
 
 Next, explore your shared purpose. What are you trying to achieve together? What value can you bring collectively that might be harder to achieve individually? Look for the common ground between individual needs, professional ambitions and wider organisational goals.
 
 A good purpose should give people something meaningful to unite around.
 
-3\. How do we want to work together?
+### 3. How do we want to work together?
 
 Finally, explore the values, principles and behaviours you want your community to stand for. Think about how you'll communicate, collaborate, make decisions and support each other. Pay particular attention to psychological safety. People should feel comfortable sharing unfinished work, asking questions, challenging ideas and learning from mistakes.
 
