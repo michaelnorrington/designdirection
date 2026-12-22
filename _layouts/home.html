@@ -26,7 +26,10 @@
             <section class="previous-writing">
                 <h2>Thinking</h2>
                 <ul class="writing-list">
-                    {% assign articles = site.thinking | sort: "order" %}
+                    {% comment %} Newest first. Articles with the same date are sorted by "order". {% endcomment %}
+                    {% assign dates = site.thinking | group_by: "date" | sort: "name" | reverse %}
+                    {% for group in dates %}
+                    {% assign articles = group.items | sort: "order" %}
                     {% for article in articles %}
                     <li class="writing-item">
                         <div class="writing-item-content">
@@ -34,6 +37,7 @@
                             <span class="writing-item-date">{{ article.date | date: "%B %Y" }}</span>
                         </div>
                     </li>
+                    {% endfor %}
                     {% endfor %}
                 </ul>
             </section>
