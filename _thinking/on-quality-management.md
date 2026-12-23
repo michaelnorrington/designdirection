@@ -15,31 +15,31 @@ Quality management is about creating the conditions where teams can consistently
 
 The NHS website is a large, established digital service, delivered by multiple product teams. Each team has its own priorities, challenges and responsibilities, but they're all contributing to the same public service.
 
-This creates an interesting challenge for design leadership. How do we make sure teams are making good design decisions, following consistent standards and improving the wider service, rather than just their individual products? The focus shifts from designing individual experiences to improving the way those experiences are designed and delivered. It's less about being involved in every design decision and more about helping teams make better decisions themselves.
+This creates an interesting challenge for design leadership. How do we make sure teams are making good design decisions, following consistent standards and improving the wider service, rather than just their individual products? As services mature, the focus shifts from designing individual experiences to improving how those experiences are designed and delivered. It's less about being involved in every decision and more about creating the conditions where teams can make good decisions themselves.
 
 ## Agreeing what good looks like
 
-One of the most important things we can do is establish a shared understanding of quality. For the NHS website, this means considering more than whether something looks on-brand or works technically.
+One of the most important things we can do is establish a shared understanding of quality. For the NHS website, this means thinking beyond whether something looks on-brand or works technically.
 
 We need to think about:
 
-- Clarity: Can people easily find and understand what they need?
-- Accessibility and inclusion: Can people use the service regardless of their needs, abilities or circumstances?
-- Clinical safety: Are we helping people make safe, informed decisions about their health?
-- Consistency: Do different products and journeys feel like part of the same service?
-- Evidence: Are we using research and data to understand whether our designs work?
+- Clarity. Can people easily find and understand what they need?
+- Accessibility and inclusion. Can people use the service regardless of their needs, abilities or circumstances?
+- Clinical safety. Are we helping people make safe, informed decisions about their health?
+- Consistency. Do different products and journeys feel like part of the same service?
+- Evidence. Are we using research and data to understand whether our designs work?
 
-These critical lenses should influence decisions throughout the design and delivery process.
+These critical lenses should influence and shape decisions throughout the design and delivery process.
 
 ## Making quality part of how teams work
 
 Having standards is useful, but standards alone don't guarantee good outcomes. Teams also need the [knowledge]({{ '/thinking/democratising-the-knowledge-about-and-within-nhs-uk/' | relative_url }}), tools and confidence to apply them. This is where design leadership becomes about supporting people, building capability and creating shared ways of working across the programme.
 
-For us, that includes sharing design patterns, improving guidance, standardising review processes, running design critiques, supporting designers and creating opportunities for teams to learn from each other. It's also about making quality part of everyday delivery, rather than something that's checked at the end.
+For us, that includes sharing design patterns, improving guidance, standardising review processes, running design critiques, supporting individual designers and creating opportunities for teams to learn from each other. It's also about making quality part of everyday delivery, rather than something that's checked at the end.
 
 Regular design assurance, accessibility reviews, user research and analytics from live services can help teams understand what's working and where improvements are needed, and then allow the team capacity to act on their findings through hypothesis-driven design and iteration.
 
-Importantly, we need to look beyond individual products. A journey might work well within one team but create problems when someone moves between services. Working across teams helps us identify these issues, reduce unnecessary differences and create a more consistent user experience, being mindful teams still need flexibility to respond to different user needs and solve different problems.
+Importantly, we need to look beyond individual products. A journey might work well within one team but create problems when someone moves between services. Working across teams helps us identify these issues, reduce unnecessary differences and create a more consistent user experience.
 
 The aim here is to help teams make good decisions, consistently, using shared standards and evidence.
 
