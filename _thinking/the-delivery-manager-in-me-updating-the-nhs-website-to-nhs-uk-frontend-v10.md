@@ -51,4 +51,4 @@ A huge thank you to everyone involved. This needed collaboration across product,
 
 It's also a good example of service design beyond individual products. Improving the whole experience sometimes means connecting teams, coordinating decisions and making sure we're designing and delivering one joined-up service, rather than a collection of separate products.
 
-Frontend v11 just around the corner, so we'll get to put what we've learned into practice again soon!
+Frontend v11 is just around the corner, so we'll get to put what we've learned into practice again soon!
