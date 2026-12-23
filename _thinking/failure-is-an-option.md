@@ -11,7 +11,7 @@ Every design team makes assumptions. We make them about what people need, how th
 
 It's easy for teams to develop a shared understanding of a problem without ever questioning whether they've got it right. Research findings, performance data, feedback and even anecdotes can all influence our thinking. The important thing is recognising where evidence ends and assumptions begin.
 
-One way I like to challenge this is through [IBM's Assumptions and Questions activity](https://www.ibm.com/design/thinking/page/toolkit/activity/assumptions-and-questions). It's a simple way to get everyone thinking about what we believe to be true, how confident we are and, importantly, what the consequences might be if we're wrong.
+One way I like to challenge this is through [IBM's Assumptions and Questions activity](https://www.ibm.com/training/enterprise-design-thinking/toolkit). It's a simple way to get everyone thinking about what we believe to be true, how confident we are and, importantly, what the consequences might be if we're wrong.
 
 The important thing is to prioritise work on assumptions that are both uncertain and potentially high-risk. This helps us focus our research and avoid spending time solving problems that don’t help us to achieve our desired outcomes.
 
