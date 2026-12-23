@@ -54,7 +54,7 @@ The intention isn't to create more meetings for the sake of it. It's to make spa
 
 ## A starting point
 
-We've now got our first shared charter, but that doesn't mean the work is done. The charter gives us something to refer back to, particularly as new designers join, priorities change and our community develops. We'll need to keep listening, reflecting and adapting our ways of working to make sure it stays useful.
+We’ve now got our first shared charter (and of course we have stickers!), but that doesn’t mean the work is done. The charter gives us something to refer back to, particularly as new designers join, priorities change and our community develops. We'll need to keep listening, reflecting and adapting our ways of working to make sure it stays useful.
 
 For me, the biggest achievement is that we've created something together that reflects who we are, what matters to us and how we want to support each other.
 
