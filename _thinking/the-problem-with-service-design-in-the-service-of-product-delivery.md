@@ -23,10 +23,6 @@ Some of our service designers have opportunities to work across multiple teams a
 
 Working across boundaries helps us understand how services connect, where responsibilities overlap and where people experience gaps between different parts of their journey. It also creates opportunities to bring together research, performance data, operational insight and different perspectives from across the health and care system.
 
-This broader understanding doesn't mean every team needs to solve the whole problem.
-
-Quite the opposite.
-
 The value of working across services is being able to bring a broader understanding of the problem into a much tighter, more informed product scope. We can identify which changes will make the greatest difference, which dependencies need addressing and which problems cannot be solved by a single product alone. This helps product managers make better decisions about what to prioritise, while giving delivery teams greater confidence that they're solving the right problems.
 
 ## Making space for service design
