@@ -1,5 +1,5 @@
 ---
-title: "Designing a self-review process against the NHS service standard"
+title: "Designing a self-review process to meet the NHS service standard"
 date: 2026-11-01
 order: 22
 description: "Good design assurance should help product teams deliver better services, not slow them down."
